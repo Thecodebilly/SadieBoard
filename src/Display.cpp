@@ -155,35 +155,6 @@ void drawDirectionArrow(int16_t cx, int16_t cy, int16_t length, float degrees, u
   gfx->drawLine(endX, endY, rightX, rightY, color);
 }
 
-void drawForgetButton(Rect &forgetButton, Rect &forgetLocationButton, Rect &themeButton, Rect &waveButton, Rect &tideButton) {
-  // 2x3 grid layout in top right (added tide button below wave)
-  int btnW = 48;  // 30% skinnier than original 68
-  int btnH = 20;
-  int gap = 1;
-  int startX = gfx->width() - (btnW * 2 + gap);
-  int startY = 2;
-  
-  // Top-left: Forget WiFi
-  forgetButton = {int16_t(startX), int16_t(startY), int16_t(btnW), int16_t(btnH)};
-  drawButton(forgetButton, "WiFi", currentTheme.success, currentTheme.text, 1);
-  
-  // Top-right: Theme toggle
-  themeButton = {int16_t(startX + btnW + gap), int16_t(startY), int16_t(btnW), int16_t(btnH)};
-  drawButton(themeButton, darkMode ? "Light" : "Dark", currentTheme.text, currentTheme.background, 1);
-  
-  // Middle-left: Forget Location
-  forgetLocationButton = {int16_t(startX), int16_t(startY + btnH + gap), int16_t(btnW), int16_t(btnH)};
-  drawButton(forgetLocationButton, "Loc", currentTheme.buttonWarning, currentTheme.text, 1);
-  
-  // Middle-right: Reset Wave
-  waveButton = {int16_t(startX + btnW + gap), int16_t(startY + btnH + gap), int16_t(btnW), int16_t(btnH)};
-  drawButton(waveButton, "Wave", currentTheme.buttonDanger, currentTheme.text, 1);
-  
-  // Bottom-right: Reset All
-  tideButton = {int16_t(startX + btnW + gap), int16_t(startY + (btnH + gap) * 2), int16_t(btnW), int16_t(btnH)};
-  drawButton(tideButton, "Reset", currentTheme.tideButtonColor, currentTheme.text, 1);
-}
-
 void drawSettingsButton(Rect &settingsButton) {
   // Single settings button in top right corner
   int btnW = 60;

@@ -9,3 +9,8 @@ node_modules/
 
 # Misc
 lib/
+
+# Stray empty files and Python caches
+/json
+/requests
+__pycache__/

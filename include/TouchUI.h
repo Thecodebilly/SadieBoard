@@ -4,7 +4,6 @@
 #include "Types.h"
 #include <XPT2046_Touchscreen.h>
 #include <vector>
-#include <time.h>
 
 // Touch hardware
 extern XPT2046_Touchscreen touch;

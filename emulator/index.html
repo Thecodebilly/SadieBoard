@@ -13,7 +13,6 @@
     --surface:   #0c1525;
     --border:    #1a2d45;
     --primary:   #00d4ff;
-    --secondary: #ff7849;
     --text:      #c8d8e8;
     --text-dim:  #5a7a99;
   }
@@ -27,9 +26,6 @@
     min-height: 100vh;
     line-height: 1.6;
   }
-
-  a { color: var(--primary); text-decoration: none; }
-  a:hover { text-decoration: underline; }
 
   /* ── Nav ──────────────────────────────────────────────────────────────────── */
   nav {
@@ -54,25 +50,6 @@
     letter-spacing: 3px;
     text-transform: uppercase;
   }
-
-  .nav-github {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: var(--text);
-    padding: 7px 16px;
-    border-radius: 8px;
-    font-size: 0.85rem;
-    transition: border-color .2s, color .2s;
-  }
-  .nav-github:hover {
-    border-color: var(--primary);
-    color: var(--primary);
-    text-decoration: none;
-  }
-  .nav-github svg { flex-shrink: 0; }
 
   /* ── Hero ─────────────────────────────────────────────────────────────────── */
   .hero {
@@ -288,52 +265,6 @@
     line-height: 1.55;
   }
 
-  /* ── Build Your Own ───────────────────────────────────────────────────────── */
-  #build {
-    background: var(--surface);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    padding: 80px 24px;
-    text-align: center;
-  }
-
-  #build h2 {
-    font-size: clamp(1.4rem, 3vw, 2rem);
-    font-weight: 700;
-    color: #fff;
-    margin-bottom: 16px;
-  }
-
-  #build p {
-    color: var(--text-dim);
-    max-width: 560px;
-    margin: 0 auto 36px;
-    font-size: 0.97rem;
-  }
-
-  .price-tag {
-    color: var(--secondary);
-    font-weight: 700;
-  }
-
-  .gh-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: var(--primary);
-    color: #060b14;
-    font-weight: 700;
-    font-size: 0.95rem;
-    padding: 13px 28px;
-    border-radius: 10px;
-    transition: opacity .2s, transform .2s;
-  }
-  .gh-btn:hover {
-    opacity: 0.88;
-    transform: translateY(-2px);
-    text-decoration: none;
-  }
-
   /* ── Footer ───────────────────────────────────────────────────────────────── */
   footer {
     padding: 32px 24px;
@@ -389,7 +320,6 @@
   @media (max-width: 480px) {
     nav { padding: 0 16px; }
     .nav-brand { font-size: 0.95rem; letter-spacing: 2px; }
-    .nav-github span { display: none; }
   }
 </style>
 </head>
